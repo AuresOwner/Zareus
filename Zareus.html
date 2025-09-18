@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Zareus Memes</title>
+<link rel="icon" type="image/png" href="https://png.pngtree.com/template/20190927/ourmid/pngtree-wolf-head-icon-logo-vector-image_310563.jpg">
 <style>
 body { margin:0; padding:0; background:black; color:white; font-family:Arial,sans-serif; text-align:center; overflow-x:hidden; }
 #particleCanvas { position:fixed; top:0; left:0; width:100%; height:100%; z-index:0; }
@@ -47,23 +48,18 @@ body { margin:0; padding:0; background:black; color:white; font-family:Arial,san
 <div class="add-meme">
   <input type="text" id="memeTitle" placeholder="Meme Title">
   <input type="file" id="memeFile" accept="image/*,video/mp4" onchange="showPreview()">
-  
-  <!-- Preview container -->
   <div id="memePreview" style="margin-top:10px;"></div>
-  
   <button onclick="addMeme()">Add Meme</button>
 </div>
 
 <div class="meme-feed" id="memeFeed"></div>
 
-<!-- First-time username overlay -->
 <div class="username-overlay" id="usernameOverlay">
   <div style="color:white; font-size:18px;">Pls Put Your Name Before You Add Memes!</div>
   <input type="text" id="usernameInput" placeholder="Enter Your Name">
   <button onclick="saveUsername()">Ok</button>
 </div>
 
-<!-- Settings overlay -->
 <div class="settings-overlay" id="settingsOverlay">
   <div class="settings-content">
     <h2>Settings</h2>
